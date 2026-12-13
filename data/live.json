@@ -1,12 +1,23 @@
 {
- "updated": "2026-12-12T21:16:54+00:00",
+ "updated": "2026-12-13T10:50:38+00:00",
  "tv": [
   {
    "name": "Love Nature: Predators",
    "id": "UCTzyZlFYjZCzg2ZWy91q4mw",
    "category": "wildlife",
    "kind": "tv",
-   "streams": [],
+   "streams": [
+    {
+     "id": "YRIkyaX2in0",
+     "title": "🔴 LIVE: Wildlife and Nature Documentaries | Love Nature: Predators",
+     "viewers": "8"
+    },
+    {
+     "id": "7ByKk5NPsRw",
+     "title": "🔴 24/7 LIVE: Wildlife Showdown | Love Nature: Predators",
+     "viewers": "37"
+    }
+   ],
    "ok": true
   },
   {
@@ -18,12 +29,12 @@
     {
      "id": "Zns4k_dICzs",
      "title": "🔴 24/7 LIVE: Wildlife & Nature Documentaries | Love Nature",
-     "viewers": "71"
+     "viewers": "31"
     },
     {
      "id": "QhahoVG0BfI",
      "title": "🔴 24/7 LIVE: Orangutan Jungle School | Love Nature",
-     "viewers": "13"
+     "viewers": "6"
     }
    ],
    "ok": true
@@ -37,17 +48,17 @@
     {
      "id": "JEvAKgSY3II",
      "title": "🔴 LIVE: Wonders of the Animal Kingdom | 24/7 Wildlife Marathon | Nat Geo Animals",
-     "viewers": "365"
+     "viewers": "161"
     },
     {
      "id": "Qp2BQr6BaPk",
      "title": "🔴 LIVE: Surviving Animal Rivalries | Animal Fight Night Livestream | Nat Geo Animals",
-     "viewers": "71"
+     "viewers": "61"
     },
     {
      "id": "MiQe9ob9aDc",
      "title": "🔴 LIVE: Predator Battles: Lions vs Leopards vs Hyenas | Savage Kingdom Livestream | Nat Geo Animals",
-     "viewers": "400"
+     "viewers": "634"
     }
    ],
    "ok": true
@@ -61,12 +72,12 @@
     {
      "id": "q91_JXr5Xto",
      "title": "Jeremy Wade Moments That Didn't Make The Cut 24/7",
-     "viewers": "75"
+     "viewers": "123"
     },
     {
      "id": "qWZozJWIQDA",
      "title": "Catching The Biggest Fish On River Monsters 24/7",
-     "viewers": "149"
+     "viewers": "169"
     }
    ],
    "ok": true
@@ -77,6 +88,11 @@
    "category": "wildlife",
    "kind": "tv",
    "streams": [
+    {
+     "id": "p9a_Y-j99mw",
+     "title": "LIVE at the waterhole - 13 December 2026",
+     "viewers": "97"
+    },
     {
      "id": "HRO9PwoduE8",
      "title": "WildEarth Channel - AD FREE",
@@ -94,7 +110,7 @@
     {
      "id": "34tfyR8mO9k",
      "title": "🔴 WATCH LIVE: FUNNIEST PET VIDEOS 24/7 🤣",
-     "viewers": "142"
+     "viewers": "71"
     }
    ],
    "ok": true
@@ -108,7 +124,7 @@
     {
      "id": "mQTBJSDMXvg",
      "title": "🔴 LIVE 24/7 🐶 Meet the Rescue Dogs of The Adoption Show 2026 | DOGTV",
-     "viewers": "7"
+     "viewers": "1"
     },
     {
      "id": "_QUdJPFM180",
@@ -132,97 +148,97 @@
     {
      "id": "OS94xU5WhrQ",
      "title": "🔴24/7 LIVE Christmas CAT TV NO ADS😺 Adorable Little Birds bring Holiday Fun for Everyone",
-     "viewers": "785"
+     "viewers": "212"
     },
     {
      "id": "QaA-Y-CJ51A",
      "title": "🔴 24/7 LIVE CHRISTMAS CAT TV NO ADS😺 Holiday Party for Forest Forest Friends ☃️Birds and Squirrels",
-     "viewers": "584"
+     "viewers": "129"
     },
     {
      "id": "u9jWAX9CrNM",
      "title": "🔴 24/7 LIVE CAT TV NO ADS😺  Birds And Squirrels Having Fun on a Rainy Day",
-     "viewers": "124"
+     "viewers": "42"
     },
     {
      "id": "GV9E4WHv5wg",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Bird Watching Extravaganza at Cozy Forest Nook Restaurant",
-     "viewers": "221"
+     "viewers": "114"
     },
     {
      "id": "tm3fMnPT6d8",
      "title": "🔴 24/7 LIVE CAT TV NO ADS😺 Beautiful Birds, Red Squirrels and Peaceful Nature",
-     "viewers": "316"
+     "viewers": "106"
     },
     {
      "id": "i15kpFZtD8Q",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Unlimited Fun with Wild Birds and Cutest Red Squirrels",
-     "viewers": "48"
+     "viewers": "18"
     },
     {
      "id": "-cTFcOqU_tE",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Countless Little Birds and their Squirrel Friends",
-     "viewers": "3.6K"
+     "viewers": "1K"
     },
     {
      "id": "HSF405hgL20",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Perfect Birds and Squirrels for Cats & Dogs to Watch 24/7",
-     "viewers": "51"
+     "viewers": "28"
     },
     {
      "id": "3qwLTBOZPmk",
      "title": "🔴24/7 LIVE CHRISTMAS CAT TV NO ADS😺 Holiday Buffet for Forest Friends🎄 Little Birds and Squirrels",
-     "viewers": "1.1K"
+     "viewers": "174"
     },
     {
      "id": "QaGCkKIPAZU",
      "title": "🔴 24/7 LIVE CAT TV NO ADS😺 Lots of Birds in Snow for Cats to Watch and Slap",
-     "viewers": "467"
+     "viewers": "191"
     },
     {
      "id": "wdJdNjMvW-Y",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Squirrels Birds & More -Tanuki Puppies and Nature Fun for All",
-     "viewers": "86"
+     "viewers": "27"
     },
     {
      "id": "aA9-nxILUH4",
      "title": "🔴 24/7 LIVE CAT TV NO ADS😺 Awesome Red Squirrels and Adorable Little Birds Forest Nut Party for All",
-     "viewers": "273"
+     "viewers": "103"
     },
     {
      "id": "PWJiDUUSNvs",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Unlimited Wild Birds and Squirrels at Autumn Festival",
-     "viewers": "193"
+     "viewers": "69"
     },
     {
      "id": "l8WwqwfVv_M",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Red Squirrels & Awesome Birds🕊️ Woodpeckers Bullfinches Starlings Siskins",
-     "viewers": "28"
+     "viewers": "14"
     },
     {
      "id": "dJVVcv9-ndg",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Midsummer Nut Party with Cutest Red Squirrels and Adorable Little Birds",
-     "viewers": "1.8K"
+     "viewers": "651"
     },
     {
      "id": "UtzudWnHCaQ",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Non-Stop Birds and Cutest Red Squirrels at Garden Galore Buffet",
-     "viewers": "1K"
+     "viewers": "298"
     },
     {
      "id": "UEyEs8AE1ss",
      "title": "🔴24/7 LIVE CAT TV NO ADS😺 Squirrel and Bird Watching: Unlimited Nature Fun for Everyone",
-     "viewers": "2.2K"
+     "viewers": "751"
     },
     {
      "id": "UXrk42u8tnw",
      "title": "🔴24/7 CAT TV NO ADS 😺 Little Birds and Red Squirrels and Nature Fun for Everyone",
-     "viewers": "317"
+     "viewers": "125"
     },
     {
      "id": "EvsLqQS_80E",
      "title": "🔴24/7 LIVE Cat TV😺 Non-Stop BIRDS and Squirrels in Relaxing Forest Corner",
-     "viewers": "127"
+     "viewers": "100"
     }
    ],
    "ok": true
@@ -236,12 +252,12 @@
     {
      "id": "0-RTk1cQ3lU",
      "title": "🔴 LIVE! 24 Hours of Unlikely Animal Friends Livestream 😻🐶 | Nat Geo Kids",
-     "viewers": "23"
+     "viewers": "10"
     },
     {
      "id": "q5xC6wv9Ut0",
      "title": "🔴 LIVE! 24 Hours of Relaxing Animal Journeys!🦓✌️🐧 | Nat Geo Kids",
-     "viewers": "113"
+     "viewers": "78"
     }
    ],
    "ok": true
@@ -255,7 +271,7 @@
     {
      "id": "AKlYVC4MF0I",
      "title": "LIVE 🍿 Zoboomafoo with the Kratt Brothers!",
-     "viewers": "40"
+     "viewers": "10"
     }
    ],
    "ok": true
@@ -271,37 +287,37 @@
     {
      "id": "m20bKZNdi98",
      "title": "LIVE Philippine Eagle - Wild Nest | Explore.org",
-     "viewers": "3"
+     "viewers": "2"
     },
     {
      "id": "OOT6YlOYgaU",
      "title": "Kitten Rescue Cat Cam powered by EXPLORE.org",
-     "viewers": "187"
+     "viewers": "85"
     },
     {
      "id": "0P_LBKqVbfs",
      "title": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org",
-     "viewers": "24"
+     "viewers": "40"
     },
     {
      "id": "Fz6sl9YJZE0",
      "title": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org",
-     "viewers": "25"
+     "viewers": "8"
     },
     {
      "id": "GGIE1E-kaMQ",
      "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org",
-     "viewers": "60"
+     "viewers": "12"
     },
     {
      "id": "5e4lsEe4Vew",
      "title": "International Wolf Center North Camera powered by EXPLORE.org",
-     "viewers": "54"
+     "viewers": "24"
     },
     {
      "id": "DHUnz4dyb54",
      "title": "Tropical Reef Camera powered by EXPLORE.org",
-     "viewers": "138"
+     "viewers": "83"
     }
    ],
    "ok": true
@@ -320,17 +336,17 @@
     {
      "id": "ljLeMq_KXpY",
      "title": "Live Wildlife Camera at The Hide | Hwange Waterhole, Zimbabwe",
-     "viewers": "6"
+     "viewers": "2"
     },
     {
      "id": "EdDdTrahHjI",
      "title": "Senyati LIVE 24/7 Waterhole Cam | Chobe, Botswana - Elephants & Wildlife",
-     "viewers": "12"
+     "viewers": "7"
     },
     {
      "id": "lPVH-2QMgtk",
      "title": "LIVE: Campi ya Kanzi Waterhole | Mount Kilimanjaro, Kenya",
-     "viewers": "1"
+     "viewers": "2"
     },
     {
      "id": "i12eS_2YV-s",
@@ -340,12 +356,12 @@
     {
      "id": "m4cAV-_7YpY",
      "title": "LIVE from Deteema Springs | Hwange National Park, Zimbabwe",
-     "viewers": ""
+     "viewers": "1"
     },
     {
      "id": "Njur5IV7icE",
      "title": "Live from Angama Mara | Maasai Mara, Kenya",
-     "viewers": ""
+     "viewers": "4"
     },
     {
      "id": "5dhmXmUD1ZE",
@@ -355,52 +371,52 @@
     {
      "id": "sQAhSkjRKGk",
      "title": "Live Safari from Nkorho Bush Lodge | 24/7 Wildlife in Sabi Sand, South Africa",
-     "viewers": "2"
+     "viewers": "1"
     },
     {
      "id": "ACc7IkdOF-Y",
      "title": "Mara River LIVE: Fig Tree Crossing Wildebeest Migration Cam",
-     "viewers": "6"
+     "viewers": "10"
     },
     {
      "id": "-rXriX4SiQk",
      "title": "Wilderness Linkwasha LIVE Cam | Hwange Waterhole 24/7 Wildlife Stream",
-     "viewers": "3"
+     "viewers": "4"
     },
     {
      "id": "XyPU5-pNg5E",
      "title": "Live from Tortilis Camp | Amboseli Waterhole with Mount Kilimanjaro",
-     "viewers": "3"
+     "viewers": "10"
     },
     {
      "id": "BaEFc79IMCA",
      "title": "LIVE: Mara River Main Crossing | Masai Mara Wildlife Cam 24/7",
-     "viewers": "8"
+     "viewers": "11"
     },
     {
      "id": "zqc0Z2oWmo8",
      "title": "Ulusaba Live Wildlife Camera | Sabi Sand, South Africa",
-     "viewers": "1"
+     "viewers": "2"
     },
     {
      "id": "qpukdDslCjk",
      "title": "Wildlife Watch LIVE: 24/7 Africa Safari | Non-Stop Waterhole Action",
-     "viewers": "80"
+     "viewers": "112"
     },
     {
      "id": "QGvjAPzImR8",
      "title": "Cat Eye LIVE Camera | Naledi Lodge, Greater Kruger Park",
-     "viewers": ""
+     "viewers": "1"
     },
     {
      "id": "ZVRUiKmCs84",
      "title": "Kalahari Salt Pan | Conservation Live Cam",
-     "viewers": "1"
+     "viewers": "6"
     },
     {
      "id": "zh5QHh9prA0",
      "title": "Simbavati Waterside Live Wildlife Camera | Klaserie Reserve, South Africa",
-     "viewers": "3"
+     "viewers": "1"
     },
     {
      "id": "vEEGzyCvL8Q",
@@ -410,7 +426,7 @@
     {
      "id": "2EZavJUNdLI",
      "title": "Twin Pan Live Hide Cam | Zarafa Camp | Selinda Reserve, Botswana",
-     "viewers": "4"
+     "viewers": "5"
     },
     {
      "id": "jIh2FYqMOw0",
@@ -420,27 +436,27 @@
     {
      "id": "Xe9CPAdyAro",
      "title": "Finch Hattons Live Wildlife Camera | Tsavo National Park",
-     "viewers": ""
+     "viewers": "3"
     },
     {
      "id": "ZWhvO6R37ck",
      "title": "Mahali Mzuri Lodge Live Cam | Maasai Mara, Kenya",
-     "viewers": ""
+     "viewers": "2"
     },
     {
      "id": "RZFMYVNhd4k",
      "title": "LIVE: Zebra Migration at Meno a Kwena | Botswana Wildlife Safari Cam",
-     "viewers": "6"
+     "viewers": "7"
     },
     {
      "id": "gdrNUUf-cQw",
      "title": "Tembe Elephant Park | Wildlife Live Stream",
-     "viewers": "34"
+     "viewers": "46"
     },
     {
      "id": "mk02pEy3FdA",
      "title": "Camelthorn Waterhole Live - Zebra Migration, Hippos & More | Botswana",
-     "viewers": "2"
+     "viewers": "6"
     },
     {
      "id": "-q7PIgn8YLY",
@@ -450,17 +466,17 @@
     {
      "id": "BmOLK7LTKbY",
      "title": "Live from the Serengeti | Wildlife Safari Cam | Serengeti Explorer",
-     "viewers": "2"
+     "viewers": "1"
     },
     {
      "id": "QDcUbYHgme4",
      "title": "Skukuza Live Wildlife Camera | Kruger Shalati, South Africa",
-     "viewers": ""
+     "viewers": "1"
     },
     {
      "id": "C9hjksOtngo",
      "title": "Roy’s Dam LIVE Cam | Big 5 Wildlife in Sabi Sand, South Africa",
-     "viewers": "3"
+     "viewers": "4"
     }
    ],
    "ok": true
@@ -474,37 +490,37 @@
     {
      "id": "wTVDrtShk7Y",
      "title": "Live Boreal Birds at the Ontario FeederWatch Cam! Cornell Lab | Powered by Perky-Pet",
-     "viewers": "74"
+     "viewers": "18"
     },
     {
      "id": "J7HO0dkkomE",
      "title": "Hellgate Ospreys Nest Cam | Cornell Lab | University of Montana",
-     "viewers": "14"
+     "viewers": "2"
     },
     {
      "id": "Mm_zVDDUeNA",
      "title": "Northern Royal Albatross Cam - NZ Dept. of Conservation #RoyalCam | Cornell Lab",
-     "viewers": "90"
+     "viewers": "40"
     },
     {
      "id": "0xFARCdZ3vA",
      "title": "Colorful Tropical Hummingbirds at the Panama Hummingbird Feeder Cam at Canopy Tower | Cornell Lab",
-     "viewers": "23"
+     "viewers": "8"
     },
     {
      "id": "afsaYKQ3vac",
      "title": "Cornell Red-tailed Hawks Live Cam - #CornellHawks | Cornell Lab",
-     "viewers": "7"
+     "viewers": "2"
     },
     {
      "id": "x10vL6_47Dw",
      "title": "🔴 Live Cornell Lab FeederWatch Cam 🔴 at Sapsucker Woods",
-     "viewers": "731"
+     "viewers": "174"
     },
     {
      "id": "WtoxxHADnGk",
      "title": "Live Tropical Birds at the Panama Fruit Feeder Cam at Canopy Lodge | Cornell Lab",
-     "viewers": "68"
+     "viewers": "26"
     }
    ],
    "ok": true
@@ -523,17 +539,17 @@
     {
      "id": "ME0dPuBtzug",
      "title": "Namibia: Live stream in the Kalahari Desert",
-     "viewers": "14"
+     "viewers": "11"
     },
     {
      "id": "AeMUdOPFcXI",
      "title": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia",
-     "viewers": "87"
+     "viewers": "78"
     },
     {
      "id": "ydYDqZQpim8",
      "title": "Namibia: Live stream in the Namib Desert",
-     "viewers": "466"
+     "viewers": "634"
     }
    ],
    "ok": true
@@ -547,7 +563,7 @@
     {
      "id": "SUXPnIEpbn4",
      "title": "Panda 24/7 HD Live At Chengdu Panda Base",
-     "viewers": "59"
+     "viewers": "49"
     }
    ],
    "ok": true
@@ -561,57 +577,57 @@
     {
      "id": "QWGYS9IOqYc",
      "title": "Live African Penguin Cam | Monterey Bay Aquarium",
-     "viewers": "17"
+     "viewers": "10"
     },
     {
      "id": "1VBPxAkaNDU",
      "title": "Live Coral Reef Cam | Monterey Bay Aquarium",
-     "viewers": "161"
+     "viewers": "26"
     },
     {
      "id": "AWJi0LgyA28",
      "title": "Live Aviary Cam | Monterey Bay Aquarium",
-     "viewers": "7"
+     "viewers": "4"
     },
     {
      "id": "zL68biE6wAs",
      "title": "Live Moon Jelly Cam | Monterey Bay Aquarium",
-     "viewers": "38"
+     "viewers": "8"
     },
     {
      "id": "eQ_foBERmzA",
      "title": "Live Jelly Cam | Monterey Bay Aquarium",
-     "viewers": "502"
+     "viewers": "131"
     },
     {
      "id": "n_GpVsz4nHU",
      "title": "Live Open Sea Cam | Monterey Bay Aquarium",
-     "viewers": "30"
+     "viewers": "32"
     },
     {
      "id": "fVa6-zCBR7A",
      "title": "Live Monterey Bay Cam | Monterey Bay Aquarium",
-     "viewers": "108"
+     "viewers": "33"
     },
     {
      "id": "dzmJXWmA2EM",
      "title": "Live Spider Crab Cam | Monterey Bay Aquarium",
-     "viewers": "17"
+     "viewers": "11"
     },
     {
      "id": "abbR-Ttd-cA",
      "title": "Live Sea Otter Cam | Monterey Bay Aquarium",
-     "viewers": "93"
+     "viewers": "55"
     },
     {
      "id": "w3LjpFhySTg",
      "title": "Live Kelp Forest Cam | Monterey Bay Aquarium",
-     "viewers": "233"
+     "viewers": "52"
     },
     {
      "id": "tEtg5Kg3voQ",
      "title": "Live Shark Cam | Monterey Bay Aquarium",
-     "viewers": "237"
+     "viewers": "61"
     }
    ],
    "ok": true
@@ -641,12 +657,12 @@
     {
      "id": "_KXHUb0wFRE",
      "title": "Sea Otter Cam 2 | Vancouver Aquarium",
-     "viewers": "135"
+     "viewers": "60"
     },
     {
      "id": "9mg9PoFEX2U",
      "title": "Sea Otter Cam | Vancouver Aquarium",
-     "viewers": "241"
+     "viewers": "134"
     }
    ],
    "ok": true
@@ -732,12 +748,12 @@
     {
      "id": "41eq4VzCYc4",
      "title": "Big Bear Bald Eagle Wide View - Cam 2",
-     "viewers": "683"
+     "viewers": "4"
     },
     {
      "id": "B4-L2nfGcuE",
      "title": "Big Bear Bald Eagle Live Nest - Cam 1",
-     "viewers": "4.1K"
+     "viewers": "1.7K"
     }
    ],
    "ok": true
@@ -756,12 +772,12 @@
     {
      "id": "7AnfOS9Bmr0",
      "title": "LIVE Muttville Wagcam Panorama | explore.org",
-     "viewers": "5"
+     "viewers": ""
     },
     {
      "id": "x0CloLdk44g",
      "title": "LIVE Muttville Wagcam From a Dog's View | explore.org",
-     "viewers": "1"
+     "viewers": "2"
     },
     {
      "id": "RIgiw5FP5Rc",
@@ -771,7 +787,7 @@
     {
      "id": "Qeq2Kax0v64",
      "title": "Full House Puppy Cam at Warrior Canine Connection powered by EXPLORE.org",
-     "viewers": "47"
+     "viewers": "26"
     },
     {
      "id": "V5RfI6dXZgY",
@@ -781,7 +797,7 @@
     {
      "id": "h-Z0wCdD3dI",
      "title": "Puppy Playroom at Warrior Canine Connection powered by EXPLORE.org",
-     "viewers": "26"
+     "viewers": "15"
     },
     {
      "id": "QdEVb1rheRE",
@@ -791,7 +807,7 @@
     {
      "id": "QF2ojZmSTWs",
      "title": "Guide Dogs Mobility Cam powered by EXPLORE.org",
-     "viewers": ""
+     "viewers": "1"
     }
    ],
    "ok": true
@@ -805,7 +821,7 @@
     {
      "id": "NqOmHpwMUxs",
      "title": "Live sea otter / fur seal cam - Seattle Aquarium",
-     "viewers": "48"
+     "viewers": "16"
     }
    ],
    "ok": true
@@ -819,7 +835,7 @@
     {
      "id": "XELu3xr35aY",
      "title": "Animal Ambassador 24/7 Live Cams - Alveus Sanctuary",
-     "viewers": "323"
+     "viewers": "187"
     }
    ],
    "ok": true
@@ -1256,6 +1272,11 @@
    "kind": "shows",
    "videos": [
     {
+     "id": "oq0vTk1sxvc",
+     "title": "Bachelor Hippo Challenges The Boss And Pays The Price #shorts #hippo #wildlife #nature #animals",
+     "published": "2026-12-13T09:00:35+00:00"
+    },
+    {
      "id": "IVbCOml_w4o",
      "title": "Frog Vs Hungry Water Snake | Wildlife Icons 202",
      "published": "2026-12-12T09:00:09+00:00"
@@ -1324,11 +1345,6 @@
      "id": "zi1JS8kUloo",
      "title": "Wild Africa's Epic Battles: Impala And Springbok Rutting Season | Wildlife Icons 106",
      "published": "2026-11-22T20:00:25+00:00"
-    },
-    {
-     "id": "XHw75eSAPW4",
-     "title": "Huge Elephant Seal Catches A Rival Sneaking Into His Harem | Planet Weird 105",
-     "published": "2026-11-21T20:00:28+00:00"
     }
    ],
    "ok": true
@@ -1424,6 +1440,16 @@
    "kind": "shows",
    "videos": [
     {
+     "id": "p9a_Y-j99mw",
+     "title": "LIVE at the waterhole - 13 December 2026",
+     "published": "2026-12-12T13:42:31+00:00"
+    },
+    {
+     "id": "3uKc4Hvuhsw",
+     "title": "Nature’s little surprises - SafariLIVE Sunrise - 13 December 2026",
+     "published": "2026-12-13T10:00:00+00:00"
+    },
+    {
      "id": "t8vJk97Tuzs",
      "title": "Wild dogs and wild affairs - SafariLIVE Sunset - 12 December 2026",
      "published": "2026-12-12T20:13:30+00:00"
@@ -1432,16 +1458,6 @@
      "id": "1Fnk7aK8w0Q",
      "title": "SafariLIVE Sunset - 13 December 2026",
      "published": "2026-12-12T13:52:18+00:00"
-    },
-    {
-     "id": "3uKc4Hvuhsw",
-     "title": "SafariLIVE Sunrise - 13 December 2026",
-     "published": "2026-12-12T13:48:20+00:00"
-    },
-    {
-     "id": "p9a_Y-j99mw",
-     "title": "LIVE at the waterhole - 13 December 2026",
-     "published": "2026-12-12T13:42:31+00:00"
     },
     {
      "id": "5gvf45-tgys",
@@ -1928,6 +1944,11 @@
    "kind": "shows",
    "videos": [
     {
+     "id": "MkWe-KaaYT0",
+     "title": "Mama Dog Dumped At Shelter Takes Wobbly Steps Toward A New Life | The Dodo",
+     "published": "2026-12-12T22:00:00+00:00"
+    },
+    {
      "id": "TczukxbfOlk",
      "title": "Woman Witnesses Man Dragging His Dog And Steps In To Change Her Life | The Dodo",
      "published": "2026-12-12T18:00:35+00:00"
@@ -1996,11 +2017,6 @@
      "id": "DWH611QHjj4",
      "title": "Woman Discovers Her Flowers Have Become A Tiny Frog Hotel | The Dodo",
      "published": "2026-12-10T14:00:25+00:00"
-    },
-    {
-     "id": "i6kA5IyR_rA",
-     "title": "Wiener Ignores Every Dog At The Park To Splash In Their \"Dirty\" Water | The Dodo",
-     "published": "2026-12-10T12:00:02+00:00"
     }
    ],
    "ok": true
@@ -2011,6 +2027,11 @@
    "category": "pets",
    "kind": "shows",
    "videos": [
+    {
+     "id": "XPapqsfF5tk",
+     "title": "My Pet is DEFINITELY on the Naughty List",
+     "published": "2026-12-13T02:00:29+00:00"
+    },
     {
      "id": "pijdcYNEP64",
      "title": "Winter Fails | Animal Watch",
@@ -2080,11 +2101,6 @@
      "id": "acuLz3dttjY",
      "title": "Cute Llamas Chew Food Together",
      "published": "2026-12-09T13:00:21+00:00"
-    },
-    {
-     "id": "pjs-EUuNx1k",
-     "title": "Golden Retriever Uses Dramatic Huffs to Make Demands",
-     "published": "2026-12-09T02:00:37+00:00"
     }
    ],
    "ok": true
